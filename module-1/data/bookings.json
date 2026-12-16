@@ -1,0 +1,35 @@
+{
+  "MT-48213": {
+    "traveler": "Ana Ferreira",
+    "trip": "Lisbon city break",
+    "departure": "2026-05-12",
+    "return": "2026-05-16",
+    "hotel": "Hotel Lisboa Mar, sea view double",
+    "flights": "LHR-LIS 07:45 / LIS-LHR 18:20",
+    "paid": 1840,
+    "currency": "EUR",
+    "status": "confirmed"
+  },
+  "MT-51877": {
+    "traveler": "Tom Becker",
+    "trip": "Porto family week",
+    "departure": "2026-07-04",
+    "return": "2026-07-11",
+    "hotel": "Casa do Douro, family suite",
+    "flights": "MUC-OPO 10:10 / OPO-MUC 14:05",
+    "paid": 3120,
+    "currency": "EUR",
+    "status": "confirmed"
+  },
+  "MT-60302": {
+    "traveler": "Priya Nair",
+    "trip": "Algarve golf escape",
+    "departure": "2026-10-02",
+    "return": "2026-10-06",
+    "hotel": "Quinta das Ondas, deluxe",
+    "flights": "DUB-FAO 06:30 / FAO-DUB 21:15",
+    "paid": 2260,
+    "currency": "EUR",
+    "status": "awaiting payment"
+  }
+}
