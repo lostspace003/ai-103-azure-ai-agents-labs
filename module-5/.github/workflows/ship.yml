@@ -1,0 +1,56 @@
+name: ship
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  id-token: write        # OIDC: no secret stored in GitHub
+  contents: read
+
+# Repository variables (deploy/setup_github_oidc.py sets them); the defaults match .env.example
+env:
+  ACR_NAME: ${{ vars.ACR_NAME || 'meridianacr' }}
+  AGENT_NAME: ${{ vars.AGENT_NAME || 'meridian-agent' }}
+  WEB_APP_NAME: ${{ vars.WEB_APP_NAME || 'meridian-web' }}
+  FOUNDRY_PROJECT_ENDPOINT: ${{ vars.FOUNDRY_PROJECT_ENDPOINT }}
+  MODEL_DEPLOYMENT_NAME: ${{ vars.MODEL_DEPLOYMENT_NAME || 'gpt-4.1' }}
+  TOOLBOX_ENDPOINT: ${{ vars.TOOLBOX_ENDPOINT }}
+
+jobs:
+  agent:
+    if: vars.AZURE_CLIENT_ID != ''        # skipped until Part 5 sets the repository variables
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - name: Build the image in the registry
+        run: az acr build --registry $ACR_NAME --platform linux/amd64
+             --image meridian-agent:gh${{ github.run_number }} ./agent
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.13'
+      - name: Create the agent version
+        run: |
+          pip install "azure-ai-projects>=2.3.0" azure-identity python-dotenv
+          python deploy/create_version.py gh${{ github.run_number }}
+
+  web:
+    needs: agent
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: azure/login@v2
+        with:
+          client-id: ${{ vars.AZURE_CLIENT_ID }}
+          tenant-id: ${{ vars.AZURE_TENANT_ID }}
+          subscription-id: ${{ vars.AZURE_SUBSCRIPTION_ID }}
+      - uses: azure/webapps-deploy@v3
+        with:
+          app-name: ${{ env.WEB_APP_NAME }}
+          package: ./web

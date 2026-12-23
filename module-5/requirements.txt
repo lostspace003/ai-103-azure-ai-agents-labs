@@ -1,0 +1,6 @@
+# One virtual environment for everything you run on your laptop:
+#   pip install -r requirements.txt
+# The container only installs agent/requirements.txt; App Service only installs web/requirements.txt.
+-r agent/requirements.txt
+-r web/requirements.txt
+-r setup/requirements.txt

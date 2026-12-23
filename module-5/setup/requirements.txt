@@ -1,0 +1,6 @@
+# Setup scripts: the Module 4 archive index and the optional Module 2 partner-hotels server
+azure-identity>=1.19.0
+azure-search-documents>=11.6.0,<12
+azure-storage-blob>=12.23.0
+mcp>=1.10.0,<2
+python-dotenv>=1.0.0

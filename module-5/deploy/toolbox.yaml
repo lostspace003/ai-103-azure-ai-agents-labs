@@ -1,0 +1,35 @@
+# The toolbox definition with the default names from .env.example.
+# deploy/create_toolbox.py creates the toolbox with the Python SDK and rewrites this file with YOUR names.
+# azd alternative:  azd ext install microsoft.foundry
+#                   azd ai project set <FOUNDRY_PROJECT_ENDPOINT>
+#                   azd ai toolbox create meridian-toolbox --from-file deploy/toolbox.yaml --no-prompt
+description: Tools Meridian's agent uses, from Modules 1 to 4
+tools:
+  - type: azure_ai_search
+    name: archive-search
+    description: Contracts, brochures and policies from Meridian's archive
+    azure_ai_search:
+      indexes:
+        - project_connection_id: ai103-search
+          index_name: meridian-archive
+  - type: web_search
+    name: web-search
+    description: Live information for practical travel questions
+  - type: mcp
+    server_label: azure-language
+    server_url: https://ai103-foundry.cognitiveservices.azure.com/language/mcp?api-version=2025-11-15-preview
+    server_description: Detect language, redact personal data, extract entities
+    project_connection_id: ai103-foundry
+    require_approval: never
+  - type: mcp
+    server_label: azure-speech
+    server_url: https://ai103-foundry.cognitiveservices.azure.com/speech/mcp?api-version=2025-11-15-preview
+    server_description: Transcribe recordings and synthesise replies
+    project_connection_id: ai103-foundry
+    require_approval: never
+  # Optional, only while the Module 2 server runs behind a devtunnel:
+  # - type: mcp
+  #   server_label: partner-hotels
+  #   server_url: https://<id>-8000.<region>.devtunnels.ms/mcp
+  #   server_description: Search and hold partner hotel rooms
+  #   require_approval: never

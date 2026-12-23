@@ -10,8 +10,9 @@ The hands-on labs for the AI-103 video course. Watch a lesson, then build the sa
 
 1. Read [Before you start](Before%20you%20start.pdf): the accounts, tools and Azure resources the labs use, and what they cost.
 2. New to Azure, Python or VS Code? Follow the three guides in [setup](setup).
-3. Select **Code**, then **Download ZIP**, and unpack it. Where a guide says `labs/module-1`, it means the folder `module-1` here.
-4. Follow the lab guide in `module-1`.
+3. Select **Code**, then **Download ZIP**, and unpack it. Where a guide says `labs/module-1`, it means the folder `module-1` here, and the same for the other modules.
+   The capstone folder (`capstone new` in some places) is `module-5`.
+4. Follow the lab guide in `module-1`, then go on in order. Later labs reuse resources from earlier ones.
 
 ## The labs
 
@@ -20,13 +21,15 @@ Everything happens at Meridian Travel Group, an invented travel company.
 | Lab | You build | Lab guide | Demo guide |
 |---|---|---|---|
 | [1](module-1) | Meridian's customer assistant: first call, chat loop, tools, policy search and guardrails | [PDF](module-1/Module%201%20-%20Lab%20guide.pdf) | [PDF](module-1/Module%201%20-%20Demo%20guide.pdf) |
-
-The next labs are added when their videos are published.
+| [2](module-2) | Meridian's booking agent: a function tool, a hotels MCP server, policy answers with Foundry IQ, a refund workflow, a trip planner and tracing | [PDF](module-2/Module%202%20-%20Lab%20guide.pdf) | [PDF](module-2/Module%202%20-%20Demo%20guide.pdf) |
+| [3](module-3) | Ears and a voice for the agent: inbox analysis, voicemails, a talking kiosk, a phone agent and translation | [PDF](module-3/Module%203%20-%20Lab%20guide.pdf) | [PDF](module-3/Module%203%20-%20Demo%20guide.pdf) |
+| [4](module-4) | Eyes for the agent: damage photos, marketing images, photo tagging, invoices, calls and a searchable archive | [PDF](module-4/Module%204%20-%20Lab%20guide.pdf) | [PDF](module-4/Module%204%20-%20Demo%20guide.pdf) |
+| [5](module-5) | The capstone: the agent in a container, versioned, with its own identity, a web app and a GitHub Actions pipeline | [PDF](module-5/Capstone%20-%20Lab%20guide.pdf) | |
 
 ## Good to know
 
 - Copy `.env.example` to `.env` and put your own values there. `.env` is never uploaded: `.gitignore` keeps it out.
-- The code signs in with `az login`, so it needs no keys.
+- The code signs in with `az login`, so it needs no keys. The one exception is the text translation step in lab 3, which reads a Translator key from your `.env`.
 - Azure resources cost money while they exist. The guides end with the clean-up steps.
 - The guides also list a Word copy and a knowledge check. Those come with the full course.
 - All names, bookings and policies are invented.

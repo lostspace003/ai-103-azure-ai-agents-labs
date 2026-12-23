@@ -1,0 +1,6 @@
+hotel_id,name,city,room,price_per_night,currency,available
+LIS-01,Hotel Lisboa Mar,Lisbon,Sea-view double,210,EUR,true
+LIS-02,Alfama Guesthouse,Lisbon,Standard double,140,EUR,true
+LIS-03,Baixa Grand,Lisbon,Junior suite,320,EUR,false
+OPO-01,Casa do Douro,Porto,Family suite,260,EUR,true
+FAO-01,Quinta das Ondas,Faro,Deluxe,190,EUR,true

@@ -1,0 +1,8 @@
+--pre
+azure-ai-projects>=2.0.0
+azure-identity>=1.19.0
+openai>=1.100.0
+python-dotenv>=1.0.0
+azure-ai-contentunderstanding>=1.1.0,<1.2
+azure-search-documents>=11.6.0,<12
+azure-storage-blob>=12.23.0
