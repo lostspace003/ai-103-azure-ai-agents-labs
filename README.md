@@ -28,15 +28,15 @@ Everything happens at Meridian Travel Group, an invented travel company.
 
 ## Which video goes with which lab
 
-The module video shows every lesson of the lab in order. The topic videos are shorter and cover one subject each. [Full course in one video](https://youtu.be/oGNlFxoblLs).
+The module video shows every lesson of the lab in order. [Full course in one video](https://youtu.be/oGNlFxoblLs).
 
-| Lab | Module video | Topic videos |
-|---|---|---|
-| 1 | [Module 1](https://youtu.be/5dv8f68BxWc) | [Set Up for Azure AI: Account, Python and VS Code](https://youtu.be/V2xVNthSoAg)<br>[Microsoft Foundry Explained: Portal, Models, Keys, Deployment](https://youtu.be/zYvglKWUnqI)<br>[Build Your First Azure AI Chat App in Python](https://youtu.be/4wLyzH3BrlY)<br>[Give an LLM Tools: Web Search, File Search, Functions](https://youtu.be/VdUPL_TBX04)<br>[Prompt Engineering vs RAG vs Fine-Tuning, with a Test](https://youtu.be/JQtxCrp_Xmg)<br>[AI Guardrails: Block Jailbreaks and Prompt Attacks](https://youtu.be/fSAI32vDyT4) |
-| 2 | [Module 2](https://youtu.be/pHmHtd5yVUM) | [What Is an AI Agent? Build One That Takes Action](https://youtu.be/M1AL4z2uVyE)<br>[MCP Explained: Build a Server and Connect It to an Agent](https://youtu.be/uOjGxl88GNo)<br>[Foundry IQ: Agents That Answer from Your Documents](https://youtu.be/1DUU6r6NiHc)<br>[Multi-Agent Workflows in Python with Human Approval](https://youtu.be/t_sCbAoI7SU)<br>[AI Agents in Production: Trace and Evaluate](https://youtu.be/49-FI6YsL-s) |
-| 3 | [Module 3](https://youtu.be/xzV2YhtK1Vg) | [Azure Language in Python: Triage a Multilingual Inbox](https://youtu.be/r93WDjBqrYE)<br>[Azure Speech in Python: Build a Kiosk That Talks](https://youtu.be/HW8lSB5mNW0)<br>[Build Real-Time Voice Agents with Azure Voice Live](https://youtu.be/-f7-pdIHVUs)<br>[Translate Text and Speech with Azure AI in Python](https://youtu.be/xzaxkMt6WlQ) |
-| 4 | [Module 4](https://youtu.be/0mN0RRJrNVo) | [AI That Sees and Creates: Photos and Images on Azure](https://youtu.be/xsT3dnl6eb8)<br>[Turn Photos, Invoices and Calls into Data with Azure AI](https://youtu.be/bvxczUPpJEY)<br>[Azure AI Search: Make Old Documents Searchable by an Agent](https://youtu.be/fhVSzcWQzMM) |
-| 5 | [Module 5](https://youtu.be/LN4Z5rHttU0) | [Ship an AI Agent: From Laptop to Hosted Agent on Azure](https://youtu.be/f1xV8lNh8R8)<br>[AI Agent Identity, CI/CD and Safe Rollback on Azure](https://youtu.be/aC0RKOAiJEw) |
+| Lab | Module video |
+|---|---|
+| 1 | [Module 1](https://youtu.be/5dv8f68BxWc) |
+| 2 | [Module 2](https://youtu.be/pHmHtd5yVUM) |
+| 3 | [Module 3](https://youtu.be/xzV2YhtK1Vg) |
+| 4 | [Module 4](https://youtu.be/0mN0RRJrNVo) |
+| 5 | [Module 5](https://youtu.be/LN4Z5rHttU0) |
 
 ## Good to know
 
